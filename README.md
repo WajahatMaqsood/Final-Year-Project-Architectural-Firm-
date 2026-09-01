@@ -33,15 +33,13 @@ The goal of this project is to:
 - Real-time conversational UI (frontend-based simulation or API integrated)
 
 ---
+## Highlights
 
-## 🛠️ Tech Stack
-
-- **Frontend:** React.js
-- **Language:** TypeScript
-- **Styling:** CSS / Tailwind CSS
-- **State Management:** React Hooks / Context API
-- **Build Tool:** Vite
-
----
-
-## 📁 Project Structure
+- React + TypeScript frontend
+- Node.js + Express REST API
+- SQL Server database
+- JWT authentication
+- Automated unit/component testing
+- Cypress end-to-end testing
+- Responsive UI
+- AI chatbot integration 
