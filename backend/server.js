@@ -81,7 +81,7 @@ app.post("/api/admin/login", async (req, res) => {
 
     const token = jwt.sign(
       { username },
-      process.env.JWT_SECRET || "secretkey",
+      process.env.JWT_SECRET || "-",
       { expiresIn: "1h" }
     );
 
@@ -104,7 +104,7 @@ app.get("/api/admin/contacts", async (req, res) => {
   const token = authHeader.split(" ")[1];
 
   try {
-    jwt.verify(token, process.env.JWT_SECRET || "secretkey");
+    jwt.verify(token, process.env.JWT_SECRET || "-");
 
     const result = await sql.query`SELECT * FROM Contacts`;
 
